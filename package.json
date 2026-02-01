@@ -1,0 +1,39 @@
+{
+  "name": "bc_extraer_info_rues_v0",
+  "version": "0.1.0",
+  "description": "Herramienta para extraer información de empresas colombianas desde el RUES (Registro Único Empresarial y Social)",
+  "main": "rues-lookup.js",
+  "scripts": {
+    "start": "node rues-lookup.js",
+    "test": "node rues-lookup.js 900866449 4"
+  },
+  "bin": {
+    "rues-lookup": "./rues-lookup.js"
+  },
+  "keywords": [
+    "rues",
+    "colombia",
+    "nit",
+    "empresa",
+    "camara-comercio",
+    "registro-mercantil",
+    "scraper",
+    "business-cyborgs"
+  ],
+  "author": "Business Cyborgs <scarlettdetekelala@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/scarlettdetekelala/bc_extraer_info_rues_v0.git"
+  },
+  "bugs": {
+    "url": "https://github.com/scarlettdetekelala/bc_extraer_info_rues_v0/issues"
+  },
+  "homepage": "https://github.com/scarlettdetekelala/bc_extraer_info_rues_v0#readme",
+  "dependencies": {
+    "puppeteer-core": "^24.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
