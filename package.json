@@ -1,7 +1,7 @@
 {
   "name": "bc_extraer_info_rues_v0",
-  "version": "0.1.0",
-  "description": "Herramienta para extraer información de empresas colombianas desde el RUES (Registro Único Empresarial y Social)",
+  "version": "0.3.0",
+  "description": "Herramienta para extraer información de empresas colombianas desde el RUES (Registro Único Empresarial y Social) con enriquecimiento de datos de fuentes terceras",
   "main": "rues-lookup.js",
   "scripts": {
     "start": "node rues-lookup.js",
